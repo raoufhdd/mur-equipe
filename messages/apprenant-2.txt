@@ -1,2 +1,3 @@
 Bonjour, je suis Apprenant 2.
 Conseil : git status avant tout.
+apprenant1 : bonne idée.
