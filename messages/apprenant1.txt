@@ -1,1 +1,2 @@
 Bonjour, je suis apprenant 1.
+Conseil : un commit, une idée.
